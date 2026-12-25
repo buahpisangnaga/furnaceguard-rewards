@@ -1,0 +1,17 @@
+{
+  "name": "furnaceguard-rewards",
+  "version": "0.1.0",
+  "description": "Escrow micro-reward keselamatan shift di Stellar testnet (Soroban)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node scripts/setup-keys.js",
+    "deploy": "node scripts/deploy.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}
